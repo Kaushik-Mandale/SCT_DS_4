@@ -16,6 +16,9 @@ Generated insights for safer traffic planning and risk assessment.
 
 Outcome: Key insights into accident-prone conditions and factors affecting traffic safety.
 
+**Dataset:** The traffic accident dataset is large (~500 MB).  
+Download it here: [US Accidents Dataset]: https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents
+
 Technologies & Libraries Used
 
 Python 3.x – Primary programming language
